@@ -1,52 +1,39 @@
-
-
 ![ZyPoo26](img/github-header-banner.png)
 
 ---
-Hemen Hemen yeni başladığım yazılım hayatımda; geliştirmeye tutkuyla bağlı, modern teknolojilerle çalışan bir yazılım geliştiriciyim. Angular ve .NET Core arasında tam entegrasyon, dinamik form yapıları ve kullanıcı deneyimi optimizasyonu konusunda çalışmalarım var. Her satır kodun mantığını sorgular, estetik ve işlevselliği bir arada sunmaya çalışırım.
+Merhaba, ben Enes 👋 .NET, C# ve Angular ile kurumsal ve endüstriyel projeler geliştiren bir Full-Stack yazılım geliştiriciyim. Üretim sahasından gelen veriyi anlaşılır ekranlara dönüştürmeyi, her satır kodun mantığını sorgulamayı ve estetikle işlevselliği bir arada sunmayı severim.
 
 ---
 ## 🚀 Hakkımda Kısaca
 
-- 🔧 Angular + .NET Core ile gerçek dünyada çalışabilecek uygulamalar geliştiriyorum
-- 🌍 Laravel ile dinamik tur rezervasyon ve tanıtım sitesi geliştirdim  
-- 🧠 Yapay zekaya resim çizdirerek görsel üretim süreçlerini projelerime entegre ettim  
-- 📹 PHP ile WebRTC tabanlı görüntülü konuşma web uygulaması geliştirdim  
-- 🎯 Dinamik form mantığı ve kullanıcı deneyimi tasarımı benim oyun alanım  
-- 🧠 Her teknik sorunu adım adım, mantıkla ve sabırla çözerim  
-- 🎨 Responsive ve dikkat çekici arayüzler tasarlamayı severim  
-- 📊 SQL ve C# ile veri modelleme, foreign key ilişkileri ve döngüsel referansları yönetirim  
+- 🔧 .NET ve Angular ile uçtan uca web uygulamaları geliştiriyorum
+- 🏭 PLC'den gelen anlık üretim verisini yazılıma aktarıp izleme ve raporlama ekranlarına dönüştürdüm
+- 📊 DevExtreme ile KPI dashboard'ları ve üretim planlama panelleri hazırladım
+- 🗄️ MS SQL tarafında Stored Procedure ve View optimizasyonu yaptım
+- 📨 RabbitMQ ve Kafka ile kuyruk yönetimi üzerine çalıştım
+- 🎓 Bilişim Sistemleri ve Teknolojileri mezunuyum, Yönetim Bilişim Sistemleri okumaya devam ediyorum
+
 ---
 ## 🛠️ Kullandığım Teknolojiler
 
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![Laravel](https://img.shields.io/badge/-Laravel-F72C1F?style=flat&logo=laravel&logoColor=white) ![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white) ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![DevExtreme](https://img.shields.io/badge/DevExtreme-FF7200?style=flat) ![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat&logo=jquery&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+![MS SQL Server](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=flat) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![Dapper](https://img.shields.io/badge/Dapper-444444?style=flat) ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ---
 ## 📂 Öne Çıkan Projeler
 
 | Proje | Açıklama | Teknolojiler |
 |-------|----------|--------------|
-| 💳 Kredi Başvuru Sistemi | Dinamik form alanlarıyla kredi türüne göre hesaplama ve başvuru | Angular, .NET Core, SQL |
-| 🌍 Tur Rezervasyon Sitesi | Laravel ile geliştirilen, kullanıcı dostu tur tanıtım ve rezervasyon platformu | Laravel, MySQL |
-| 🧠 AI Görsel Üretimi | Yapay zekaya resim çizdirerek içerik üretimi ve görsel destek | AI API, Prompt Engineering |
-| 📹 Görüntülü Konuşma Web Uygulaması | PHP ve WebRTC ile gerçek zamanlı video görüşme sistemi | PHP, WebRTC, JavaScript |
+| 🧭 [Kadro Pusulası](https://kadro.enesdemir.tr) | Kamu ilanlarını profiline göre eşleştiren uygulama | .NET, Angular, MS SQL, Dapper |
+| 🏭 Üretim İzleme ve Planlama Sistemi | Bir firma için anlık üretim izleme, raporlama ve planlama panelleri | .NET, DevExtreme, jQuery, PLC |
+| 🔎 Barkod Okuma ve Üretim Doğrulama | Bir firma için PLC entegreli barkod okuma ve anlık doğrulama sistemi | C#, SQL, PLC |
+| 📹 Görüntülü Görüşme ve Kimlik Doğrulama | Görüntülü görüşme ile dijital kimlik doğrulama uygulaması | PHP |
+| 🌐 [Teknik Servis Web Sitesi](https://camlicateknikservis.com) | SEO uyumlu kurumsal web sitesi | Web, SEO |
 
 ---
-
 ## 📫 Bana Ulaşın
 
-- [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enes-demir-26-zypoo) [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/demr_ens)
+- 🌍 [enesdemir.tr](https://enesdemir.tr)
 - 📧 enesssdemirr@gmail.com
----
-
-💡 Her yeni projede öğrenmeye ve gelişmeye açık bir geliştirici olarak, kodun mantığını ve kullanıcı deneyimini birlikte optimize etmeye devam ediyorum. Profilimi ziyaret ettiğiniz için teşekkürler!
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZyPoo26/ZyPoo26/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ZyPoo26/ZyPoo26/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ZyPoo26/ZyPoo26/output/pacman-contribution-graph.svg">
-</picture>
-
----
+- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/enes-demir-26-zypoo) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://www.instagram.com/demr_ens)
